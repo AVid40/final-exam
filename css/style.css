@@ -1,0 +1,40 @@
+ul {
+    list-style: disc;
+    padding: 5px;
+    margin: 5px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    padding: 20px;
+}
+
+
+input[type="text"] {
+    width: 100%;
+    padding: 5px;
+}
+
+#register-btn {
+    transition: transform 0.2s ease-out;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+#register-btn:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
